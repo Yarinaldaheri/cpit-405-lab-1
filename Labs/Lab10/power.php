@@ -1,11 +1,9 @@
 <?php
-// Student ID: 2307260
-// Name: Yarin Aldaheri
-// CPIT-405 Lab 10 - Task 1: Power function
+
 
 function power($base, $exponent)
 {
-    // negative exponent: 2^-3 = 1 / 2^3
+    
     if ($exponent < 0) {
         return 1 / power($base, -$exponent);
     }
