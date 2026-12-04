@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 11: Ajax and JSON</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: #f3f4f6;
+      text-align: center;
+    }
+    header {
+      padding: 20px;
+    }
+    .card {
+      background-color: white;
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    .back {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #4f5b93;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .back:hover {
+      background-color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th,
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #4f5b93;
+      color: white;
+    }
+    .note {
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lab 11: Ajax and JSON</h1>
+    <p>The page requests the PHP script with Ajax. The JSON data is shown in the table and in the Console.</p>
+  </header>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <p id="message" class="note">Loading...</p>
+  </div>
+
+  <a class="back" href="../Labs.html">&larr; Back to Labs</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
